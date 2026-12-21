@@ -1,0 +1,4 @@
+Model,ROC-AUC,Avg Precision,Brier Score,ECE,Operating Threshold,Precision @ Target,Recall,False Positives,False Negatives
+XGBoost,0.676,0.0453,0.0826,0.2259,0.1631,0.0219,0.8505,65785,259
+Logistic Regression,0.744,0.0524,0.195,0.3862,0.3362,0.0267,0.8505,53786,259
+Random Forest,0.769,0.0651,0.1033,0.2844,0.2931,0.0303,0.8505,47212,259

@@ -1,0 +1,4 @@
+Model,ROC-AUC,Avg Precision,Brier Score,ECE,Youden Threshold,Precision,Recall,Youden J,False Positives,False Negatives
+XGBoost,0.6792,0.0466,0.076,0.2142,0.2764,0.0333,0.5661,0.273,28473,752
+Logistic Regression,0.744,0.0524,0.1951,0.3863,0.4713,0.0385,0.6821,0.3781,29532,551
+Random Forest,0.7663,0.0648,0.1031,0.2843,0.3472,0.0419,0.6595,0.3907,26113,590

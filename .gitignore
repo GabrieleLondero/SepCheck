@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Datasets & large generated artifacts
+data/
+*.psv
+*.joblib
+*.pkl
+sepsis_xgboost_model.json
+predictions.csv
+test_predictions.csv
+
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,4 @@
+Comparison,AUC_1,AUC_2,AUC_Difference,Z_score,p_value
+XGBoost vs Logistic Regression,0.676,0.744,-0.068,-10.0426,0.0
+XGBoost vs Random Forest,0.676,0.769,-0.093,-15.3115,0.0
+Logistic Regression vs Random Forest,0.744,0.769,-0.0251,-4.8909,1.0036307536154254e-06
